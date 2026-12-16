@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Hem",
+    "length_cm": 80,
+    "copies": 3
+  },
+  {
+    "id": "Belt",
+    "length_cm": 120,
+    "copies": 2
+  },
+  {
+    "id": "Bow",
+    "length_cm": 30,
+    "copies": 4
+  }
+]
