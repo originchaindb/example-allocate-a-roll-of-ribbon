@@ -1,6 +1,6 @@
 # Allocate a roll of ribbon
 
-**Clothing repair** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3008) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#allocate-a-roll-of-ribbon)
+**Clothing repair** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3008)
 
 **Will seven metres be enough?** A tailor has one roll for three orders. A length in metres and a cutting list in centimetres need a common unit before we can compare them.
 
